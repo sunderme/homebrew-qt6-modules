@@ -723,6 +723,7 @@ jobs:
     name: Mac OS X quazip
     runs-on: macos-15-intel
     # if: ${{ always() }}
+    if: False
     needs: qt5compat
 
     steps:
@@ -842,7 +843,8 @@ jobs:
     name: Mac OS X poppler
     needs: base
     runs-on: macos-15-intel
-    if: ${{ always() }}
+    if: False
+    # if: ${{ always() }}
 
     steps:
     - name: Checkout
